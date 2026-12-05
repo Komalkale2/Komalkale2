@@ -131,7 +131,7 @@ Transforming raw data into meaningful insights.
 - Oracle Cloud Foundations
 - Oracle DevOps Professional
 - Nandi Foundation Program
-- Rubicon Future Skills Program
+- Rubicon Foundation and Deustche Bank Future Skills Program
 
 ---
 
